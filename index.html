@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quilted leather biker jacket · Cognac</title>
+<meta name="claude:search" content="A product photo preview for a leather jacket, laid out like an online shop's product page. A large studio photo with a strip of views sits beside a dark panel of the reference photos it was made from; choosing a view highlights its references, and every photo opens in a magnifying zoom viewer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, a fitting-room proof for a client.
+   IDEA: a shop product page beside the workshop's evidence board.
+   PICTURE: the large studio photo of the jacket on white, with its six views below.
+   COLOUR and TYPE: white stage, espresso lining-brown panel, cognac accent; Jost (like the CODICE label) + Inter.
+   LAYOUT: references left (dark panel), gallery right; stacks to gallery first on phones. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f1ec,#161210);--stage:#fff;--ink:light-dark(#1d1814,#efe9e2);--mute:light-dark(#7d7369,#a99d91);
+  --line:light-dark(#e4ddd3,#2f2722);--panel:#241a14;--panel2:#2f231b;--pink:#efe6dc;--pmute:#b3a294;--acc:#b8642a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,.f{font-family:Jost,Inter,sans-serif}
+.wrap{max-width:1320px;margin:0 auto;padding:clamp(20px,3vw,40px) max(4vw,16px) 56px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:clamp(18px,2.5vw,28px)}
+h1{margin:0;font-size:clamp(30px,3.4vw,44px);font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h1 span{color:var(--acc)}
+header p{margin:0;color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(16px,2vw,28px);align-items:stretch}
+/* references */
+.refs{grid-column:1;grid-row:1;background:var(--panel);color:var(--pink);border-radius:14px;padding:clamp(18px,2vw,26px)}
+.refs h2{margin:0 0 4px;font-size:22px;font-weight:500}
+.refs .lead{margin:0 0 18px;color:var(--pmute);font-size:14px;min-height:2.6em}
+.refs .lead b{color:#fff;font-weight:500}
+.group{margin-top:16px}
+.group h3{margin:0 0 10px;font:500 13px Inter,sans-serif;color:var(--pmute)}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ref{all:unset;cursor:zoom-in;display:block;transition:opacity .25s,transform .25s}
+.ref img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;background:var(--panel2);outline:2px solid transparent;outline-offset:2px;transition:outline-color .25s}
+.ref span{display:block;font-size:13px;line-height:1.3;margin-top:6px;color:var(--pink);text-wrap:balance}
+.rgrid{align-items:start}.rgrid.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ref:focus-visible img{outline-color:#fff}
+.refs.focus .ref:not(.on){opacity:.28}
+.refs.focus .ref.on img{outline-color:var(--acc)}
+/* gallery */
+.gal{grid-column:2;grid-row:1;background:var(--stage);color:#1d1814;border-radius:14px;padding:clamp(14px,2vw,24px);border:1px solid var(--line)}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:24px;align-items:start}
+.stage{position:relative;overflow:hidden;border-radius:10px;aspect-ratio:4/5;cursor:zoom-in;background:#fff}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:transform .12s ease-out}
+.stage.zoom img{transform:scale(2.6)}
+.side h2{margin:4px 0 6px;font-size:26px;font-weight:500;line-height:1.1}
+.side p{margin:0 0 16px;color:#7d7369;font-size:14px}
+.side .count{font:500 13px Inter,sans-serif;color:#b8642a;margin-bottom:6px}
+.btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:#241a14;color:#fff;font:500 14px Inter,sans-serif}
+.btn:focus-visible{outline:2px solid #b8642a;outline-offset:2px}
+.arrows{display:flex;gap:8px;margin-top:10px}
+.arrows .btn{background:#efe9e2;color:#241a14;padding:0;width:44px;justify-content:center;font-size:18px}
+.thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:16px}
+.th{all:unset;cursor:pointer;display:block}
+.th img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:7px;border:1px solid #e4ddd3;background:#fff;transition:border-color .2s}
+.th span{display:block;font-size:13px;margin-top:6px;color:#7d7369;line-height:1.25}
+.th.on img{border:2px solid #b8642a}.th.on span{color:#1d1814;font-weight:500}
+.th:focus-visible img{outline:2px solid #b8642a;outline-offset:2px}
+.hint{margin:14px 0 0;font-size:13px;color:#7d7369}
+@media(max-width:960px){.main{grid-template-columns:1fr}.side{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}.side p{display:none}.side h2{font-size:22px;margin:0}.arrows{margin:0}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.gal{grid-column:1;grid-row:1}.refs{grid-row:2;position:static}.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* viewer */
+#v{position:fixed;inset:0;z-index:9;background:rgba(18,13,10,.95);display:none}
+#v.on{display:block}
+#vs{position:absolute;inset:60px 76px 64px;display:flex;align-items:center;justify-content:center;gap:24px}
+#vw{position:relative;flex:none;cursor:crosshair}
+#vb{display:block;max-height:calc(100vh - 124px);max-width:44vw;border-radius:6px;background:#fff}
+#vl{position:absolute;display:none;pointer-events:none;border:1px solid rgba(255,255,255,.95);background:rgba(255,255,255,.16)}
+#vp{flex:none;width:42vw;height:calc(100vh - 124px);border-radius:6px;background:#fff no-repeat;visibility:hidden}
+#vc{position:absolute;left:0;right:0;bottom:20px;text-align:center;color:#efe6dc;font-size:15px}
+#vh{position:absolute;left:0;right:0;top:20px;text-align:center;color:#a99d91;font-size:13px}
+.vn,#vx{all:unset;cursor:pointer;position:absolute;color:#fff;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;font-size:26px}
+.vn:hover,#vx:hover{background:rgba(255,255,255,.1)}.vn:focus-visible,#vx:focus-visible{outline:2px solid #b8642a}
+#vprev{left:16px;top:50%;margin-top:-24px}#vnext{right:16px;top:50%;margin-top:-24px}#vx{top:10px;right:14px}
+@media(max-width:860px),(hover:none){#vp{display:none}#vb{max-width:calc(100vw - 32px);max-height:calc(100vh - 150px)}#vs{inset:56px 16px 90px}#vw{cursor:default}#vprev,#vnext{top:auto;bottom:16px;margin:0}#vh{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Quilted leather biker jacket <span>· Cognac</span></h1>
+    <p>6 studio photos, made from 9 reference photos</p>
+  </header>
+  <div class="grid">
+    <section class="gal" aria-label="Product photos">
+      <div class="main">
+        <div class="stage" id="stage" title="Hover to magnify, click to open"><img id="mainImg" alt=""></div>
+        <div class="side">
+          <div class="count f" id="count"></div>
+          <h2 id="mainCap"></h2>
+          <p>Hover over the photo to magnify it. Click to open it full size with a zoom lens.</p>
+          <button class="btn" id="open">Open full size</button>
+          <div class="arrows"><button class="btn" id="prev" aria-label="Previous view">←</button><button class="btn" id="next" aria-label="Next view">→</button></div>
+        </div>
+      </div>
+      <div class="thumbs" id="thumbs"></div>
+    </section>
+    <aside class="refs" id="refs" aria-label="Reference photos">
+      <h2>Reference photos</h2>
+      <p class="lead" id="lead"></p>
+      <div class="group"><h3>On the mannequin</h3><div class="rgrid" id="rm"></div></div>
+      <div class="group"><h3>Close-ups</h3><div class="rgrid four" id="rd"></div></div>
+    </aside>
+  </div>
+</div>
+
+<div id="v" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div id="vh">Move over the photo to zoom · scroll to change zoom · ← → to browse · Esc to close</div>
+  <div id="vs"><div id="vw"><img id="vb" alt=""><div id="vl"></div></div><div id="vp"></div></div>
+  <div id="vc"></div>
+  <button class="vn" id="vprev" aria-label="Previous">‹</button><button class="vn" id="vnext" aria-label="Next">›</button>
+  <button id="vx" aria-label="Close">×</button>
+</div>
+
+<script>
+{
+const D = {"finals": [{"id": "front", "src": "images/final/front.jpg", "cap": "Front", "refs": ["IMG_3055", "IMG_3057", "IMG_3058", "IMG_3062", "IMG_3061", "IMG_2898"]}, {"id": "three_quarter", "src": "images/final/three_quarter.jpg", "cap": "Three-quarter", "refs": ["IMG_3055", "IMG_3057", "IMG_3058", "IMG_3062", "IMG_3061"]}, {"id": "back", "src": "images/final/back.jpg", "cap": "Back", "refs": ["IMG_3055", "IMG_3057", "IMG_3058", "IMG_3062", "IMG_3061"]}, {"id": "collar", "src": "images/final/collar.jpg", "cap": "Collar & label", "refs": ["IMG_3055", "IMG_3057", "IMG_3058", "IMG_3062", "IMG_3061", "IMG_2898", "IMG_2895"]}, {"id": "shoulder", "src": "images/final/shoulder.jpg", "cap": "Shoulder", "refs": ["IMG_3055", "IMG_3057", "IMG_3058", "IMG_3062", "IMG_3061", "IMG_2891"]}, {"id": "waist_strap", "src": "images/final/waist_strap.jpg", "cap": "Waist strap", "refs": ["IMG_3055", "IMG_3057", "IMG_3058", "IMG_3062", "IMG_3061", "IMG_2897"]}], "refs": [{"id": "IMG_3055", "src": "images/source/IMG_3055.jpg", "role": "mannequin", "cap": "Front", "for": ["front", "three_quarter", "back", "collar", "shoulder", "waist_strap"], "forLabels": ["Front", "Three-quarter", "Back", "Collar & label", "Shoulder", "Waist strap"]}, {"id": "IMG_3057", "src": "images/source/IMG_3057.jpg", "role": "mannequin", "cap": "Three-quarter front", "for": ["front", "three_quarter", "back", "collar", "shoulder", "waist_strap"], "forLabels": ["Front", "Three-quarter", "Back", "Collar & label", "Shoulder", "Waist strap"]}, {"id": "IMG_3058", "src": "images/source/IMG_3058.jpg", "role": "mannequin", "cap": "Back", "for": ["front", "three_quarter", "back", "collar", "shoulder", "waist_strap"], "forLabels": ["Front", "Three-quarter", "Back", "Collar & label", "Shoulder", "Waist strap"]}, {"id": "IMG_3062", "src": "images/source/IMG_3062.jpg", "role": "mannequin", "cap": "Three-quarter back", "for": ["front", "three_quarter", "back", "collar", "shoulder", "waist_strap"], "forLabels": ["Front", "Three-quarter", "Back", "Collar & label", "Shoulder", "Waist strap"]}, {"id": "IMG_3061", "src": "images/source/IMG_3061.jpg", "role": "mannequin", "cap": "Back close-up", "for": ["front", "three_quarter", "back", "collar", "shoulder", "waist_strap"], "forLabels": ["Front", "Three-quarter", "Back", "Collar & label", "Shoulder", "Waist strap"]}, {"id": "IMG_2891", "src": "images/source/IMG_2891.jpg", "role": "detail", "cap": "Quilted shoulder", "for": ["shoulder"], "forLabels": ["Shoulder"]}, {"id": "IMG_2895", "src": "images/source/IMG_2895.jpg", "role": "detail", "cap": "Snap and zip", "for": ["collar"], "forLabels": ["Collar & label"]}, {"id": "IMG_2897", "src": "images/source/IMG_2897.jpg", "role": "detail", "cap": "Waist strap", "for": ["waist_strap"], "forLabels": ["Waist strap"]}, {"id": "IMG_2898", "src": "images/source/IMG_2898.jpg", "role": "detail", "cap": "CODICE label", "for": ["front", "collar"], "forLabels": ["Front", "Collar & label"]}]};
+const $ = s => document.querySelector(s);
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur = 0;
+
+$('#thumbs').innerHTML = D.finals.map((f, k) =>
+  `<button class="th" data-k="${k}"><img src="${esc(f.src)}" alt="${esc(f.cap)}" loading="lazy"><span>${esc(f.cap)}</span></button>`).join('');
+const refHtml = r => `<button class="ref" data-id="${esc(r.id)}"><img src="${esc(r.src)}" alt="${esc(r.cap)}" loading="lazy"><span>${esc(r.cap)}</span></button>`;
+$('#rm').innerHTML = D.refs.filter(r => r.role === 'mannequin').map(refHtml).join('');
+$('#rd').innerHTML = D.refs.filter(r => r.role !== 'mannequin').map(refHtml).join('');
+
+function select(k) {
+  cur = (k + D.finals.length) % D.finals.length;
+  const f = D.finals[cur];
+  $('#mainImg').src = f.src; $('#mainImg').alt = f.cap;
+  $('#mainCap').textContent = f.cap;
+  $('#count').textContent = `View ${cur + 1} of ${D.finals.length}`;
+  document.querySelectorAll('.th').forEach(t => t.classList.toggle('on', +t.dataset.k === cur));
+  document.querySelectorAll('.ref').forEach(r => r.classList.toggle('on', f.refs.includes(r.dataset.id)));
+  $('#refs').classList.add('focus');
+  $('#lead').innerHTML = `Highlighted: the ${f.refs.length} photos used for <b>${esc(f.cap)}</b>.`;
+}
+document.querySelectorAll('.th').forEach(t => t.onclick = () => select(+t.dataset.k));
+$('#prev').onclick = () => select(cur - 1);
+$('#next').onclick = () => select(cur + 1);
+
+// in-place magnifier on the main photo
+const stage = $('#stage'), mi = $('#mainImg');
+stage.addEventListener('mousemove', e => {
+  const r = stage.getBoundingClientRect();
+  mi.style.transformOrigin = `${(e.clientX - r.left) / r.width * 100}% ${(e.clientY - r.top) / r.height * 100}%`;
+  stage.classList.add('zoom');
+});
+stage.addEventListener('mouseleave', () => stage.classList.remove('zoom'));
+
+// full viewer with lens + side pane
+let list = [], vi = 0, z = 3;
+function openV(items, k) { list = items; showV(k); $('#v').classList.add('on'); $('#vx').focus(); }
+function showV(k) {
+  vi = (k + list.length) % list.length; hideZ();
+  $('#vb').src = list[vi].src;
+  $('#vp').style.backgroundImage = `url("${list[vi].src}")`;
+  $('#vc').textContent = `${list[vi].cap}  ·  ${vi + 1} / ${list.length}`;
+}
+function hideZ() { $('#vl').style.display = 'none'; $('#vp').style.visibility = 'hidden'; }
+function closeV() { $('#v').classList.remove('on'); hideZ(); }
+function moveZ(e) {
+  const r = $('#vb').getBoundingClientRect(), p = $('#vp'), l = $('#vl');
+  if (!p.offsetWidth) return;
+  const lw = Math.min(r.width, p.clientWidth / z), lh = Math.min(r.height, p.clientHeight / z);
+  const x = Math.max(0, Math.min(r.width - lw, e.clientX - r.left - lw / 2));
+  const y = Math.max(0, Math.min(r.height - lh, e.clientY - r.top - lh / 2));
+  Object.assign(l.style, {display: 'block', left: x + 'px', top: y + 'px', width: lw + 'px', height: lh + 'px'});
+  p.style.visibility = 'visible';
+  p.style.backgroundSize = `${r.width * z}px ${r.height * z}px`;
+  p.style.backgroundPosition = `${-x * z}px ${-y * z}px`;
+}
+$('#vw').addEventListener('mousemove', moveZ);
+$('#vw').addEventListener('mouseleave', hideZ);
+$('#vw').addEventListener('wheel', e => { e.preventDefault(); z = Math.max(1.5, Math.min(8, z * (e.deltaY < 0 ? 1.15 : .87))); moveZ(e); }, {passive: false});
+$('#vprev').onclick = () => showV(vi - 1);
+$('#vnext').onclick = () => showV(vi + 1);
+$('#vx').onclick = closeV;
+$('#v').addEventListener('click', e => { if (e.target.id === 'v' || e.target.id === 'vs') closeV(); });
+stage.onclick = () => openV(D.finals, cur);
+$('#open').onclick = () => openV(D.finals, cur);
+document.querySelectorAll('.ref').forEach(b => b.onclick = () => {
+  const k = D.refs.findIndex(r => r.id === b.dataset.id);
+  openV(D.refs.map(r => ({src: r.src, cap: `${r.cap} — used for ${r.forLabels.join(', ')}`})), k);
+});
+document.addEventListener('keydown', e => {
+  const open = $('#v').classList.contains('on');
+  if (open && e.key === 'Escape') closeV();
+  else if (e.key === 'ArrowLeft') open ? showV(vi - 1) : select(cur - 1);
+  else if (e.key === 'ArrowRight') open ? showV(vi + 1) : select(cur + 1);
+});
+select(0);
+}
+</script>
+</body>
+</html>
